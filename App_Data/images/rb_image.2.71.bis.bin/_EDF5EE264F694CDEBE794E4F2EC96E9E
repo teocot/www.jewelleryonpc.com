@@ -1,0 +1,143 @@
+RingTemplates
+{
+		Template
+		{
+			TableCut.CircleV.Claw.TableCut
+			Cut 0 0 0.98 0 0 0 0.36 0.36 0.43
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.77 0 0 0 0.43 0.43 0.36
+		}//Template
+		Template
+		{
+			TableCut.CircleV.EndSet.TableCut
+			Cut 0 0 0.99 0 0 0 0.43 0.43 0.54
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.79 0 0 0 0.55 0.55 0.38
+		}//Template
+		Template
+		{
+			TableCut.Oval.Bezel.TableCut
+			Cut 0 0 1.02 0 0 0 0.36 0.36 0.43
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.89 0 0 0 0.43 0.43 0.36
+		}//Template
+		Template
+		{
+			TableCut.Oval.Claw.TableCut
+			Cut 0 0 1.15 0 0 0 0.36 0.36 0.43
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.96 0 0 0 0.43 0.43 0.36
+		}//Template
+		Template
+		{
+			TableCut.Oval.EndSet.TableCut
+			Cut 0 0 1.13 0 0 0 0.36 0.36 0.43
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.95 0 0 0 0.43 0.43 0.36
+		}//Template
+		Template
+		{
+			TableCut.OvalOpen.Bezel.TableCut
+			Cut 0 0 0.85 0 0 0 0.36 0.36 0.43
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.71 0 0 0 0.43 0.43 0.36
+		}//Template
+		Template
+		{
+			TableCut.OvalOpen.Claw.TableCut
+			Cut 0 0 0.98 0 0 0 0.36 0.36 0.43
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.78 0 0 0 0.43 0.43 0.36
+		}//Template
+		Template
+		{
+			TableCut.OvalOpen.EndSet.TableCut
+			Cut 0 0 0.94 0 0 0 0.36 0.36 0.43
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.76 0 0 0 0.43 0.43 0.36
+		}//Template
+		Template
+		{
+			TableCut.OvalV.Bezel.TableCut
+			Cut 0 0 0.87 0 0 0 0.36 0.36 0.43
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.73 0 0 0 0.43 0.43 0.36
+		}//Template
+		Template
+		{
+			TableCut.OvalV.Claw.TableCut
+			Cut 0 0 0.97 0 0 0 0.36 0.36 0.43
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.78 0 0 0 0.43 0.43 0.36
+		}//Template
+		Template
+		{
+			TableCut.OvalV.EndSet.TableCut
+			Cut 0 0 0.96 0 0 0 0.36 0.36 0.43
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.77 0 0 0 0.43 0.43 0.36
+		}//Template
+		Template
+		{
+			TableCut.Rectangle.Bezel.TableCut
+			Cut 0 0 1.02 0 0 0 0.36 0.36 0.43
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.89 0 0 0 0.43 0.43 0.36
+		}//Template
+		Template
+		{
+			TableCut.Rectangle.Claw.TableCut
+			Cut 0 0 1.15 0 0 0 0.36 0.36 0.43
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.96 0 0 0 0.43 0.43 0.36
+		}//Template
+		Template
+		{
+			TableCut.Rectangle.EndSet.TableCut
+			Cut 0 0 1.13 0 0 0 0.36 0.36 0.43
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.95 0 0 0 0.43 0.43 0.36
+		}//Template
+		Template
+		{
+			TableCut.RectangleOpen.Bezel.TableCut
+			Cut 0 0 0.84 0 0 0 0.36 0.36 0.43
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.71 0 0 0 0.43 0.43 0.36
+		}//Template
+		Template
+		{
+			TableCut.RectangleOpen.Claw.TableCut
+			Cut 0 0 0.96 0 0 0 0.36 0.36 0.43
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.77 0 0 0 0.43 0.43 0.36
+		}//Template
+		Template
+		{
+			TableCut.RectangleOpen.EndSet.TableCut
+			Cut 0 0 0.94 0 0 0 0.36 0.36 0.43
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.76 0 0 0 0.43 0.43 0.36
+		}//Template
+		Template
+		{
+			TableCut.RectangleV.Bezel.TableCut
+			Cut 0 0 0.87 0 0 0 0.36 0.36 0.43
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.73 0 0 0 0.43 0.43 0.36
+		}//Template
+		Template
+		{
+			TableCut.RectangleV.Claw.TableCut
+			Cut 0 0 0.97 0 0 0 0.36 0.36 0.43
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.78 0 0 0 0.43 0.43 0.36
+		}//Template
+		Template
+		{
+			TableCut.RectangleV.EndSet.TableCut
+			Cut 0 0 0.96 0 0 0 0.36 0.36 0.43
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.78 0 0 0 0.43 0.43 0.36
+		}//Template
+}//RingTemplates

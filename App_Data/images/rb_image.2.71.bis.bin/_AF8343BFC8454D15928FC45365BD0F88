@@ -1,0 +1,11 @@
+  Material
+  {
+    Ambient        Color 0.137255 0.313726 0.360784 0.01
+    Diffuse        Color 0.137255 0.313726 0.360784 0.01
+    Emissive       Color 0.137255 0.313726 0.360784 0.01
+    Specular       Color 0.137255 0.313726 0.360784 0.01
+    Shininess      30
+    FrontAndBack 1032
+    HasTexture true
+    TextureName gold
+  }//Material

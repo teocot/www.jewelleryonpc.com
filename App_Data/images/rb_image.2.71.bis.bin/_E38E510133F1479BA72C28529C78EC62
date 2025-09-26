@@ -1,0 +1,11 @@
+  Material
+  {
+    Ambient        Color 0.0627451 0 0.0823529 0.83
+    Diffuse        Color 0.0627451 0 0.0823529 0.83
+    Emissive       Color 0.0627451 0 0.0823529 0.83
+    Specular       Color 0.0627451 0 0.0823529 0.83
+    Shininess      50
+    FrontAndBack 1032
+    HasTexture: true
+    TextureName: diamond
+  }//Material

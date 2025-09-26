@@ -1,0 +1,192 @@
+RingTemplates
+{
+		Template
+		{
+			Oval.Circle.Bezel.Oval
+			Cut 0 0 1.05 0 0 0 0.44 0.5 0.42
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.98 0 0 0 0.38 0.58 0.49
+		}//Template
+		Template
+		{
+			Oval.Circle.Claw.Oval
+			Cut 0 0 1.05 0 0 0 0.44 0.5 0.42
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.98 0 0 0 0.38 0.58 0.49
+		}//Template
+		Template
+		{
+			Oval.Circle.EndSet.Oval
+			Cut 0 0 1.05 0 0 0 0.44 0.5 0.42
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.98 0 0 0 0.38 0.58 0.49
+		}//Template
+		Template
+		{
+			Oval.CircleOpen.Bezel.Oval
+			Cut 0 0 0.87 0 0 0 0.44 0.5 0.42
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.78 0 0 0 0.38 0.58 0.49
+		}//Template
+		Template
+		{
+			Oval.CircleOpen.Claw.Oval
+			Cut 0 0 0.87 0 0 0 0.44 0.5 0.42
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.79 0 0 0 0.38 0.58 0.49
+		}//Template
+		Template
+		{
+			Oval.CircleOpen.EndSet.Oval
+			Cut 0 0 0.87 0 0 0 0.52 0.5 0.42
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.79 0 0 0 0.45 0.49 0.49
+		}//Template
+		Template
+		{
+			Oval.CircleV.Bezel.Oval
+			Cut 0 0 0.86 0 0 0 0.44 0.5 0.42
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.78 0 0 0 0.38 0.58 0.49
+		}//Template
+		Template
+		{
+			Oval.CircleV.Claw.Oval
+			Cut 0 0 0.87 0 0 0 0.44 0.5 0.42
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.79 0 0 0 0.38 0.58 0.49
+		}//Template
+		Template
+		{
+			Oval.CircleV.EndSet.Oval
+			Cut 0 0 0.87 0 0 0 0.54 0.56 0.42
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.8 0 0 0 0.49 0.49 0.45
+		}//Template
+		Template
+		{
+			Oval.Oval.Bezel.Oval
+			Cut 0 0 1.05 0 0 0 0.44 0.5 0.42
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.98 0 0 0 0.38 0.58 0.49
+		}//Template
+		Template
+		{
+			Oval.Oval.Claw.Oval
+			Cut 0 0 1.05 0 0 0 0.44 0.5 0.42
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.98 0 0 0 0.38 0.58 0.49
+		}//Template
+		Template
+		{
+			Oval.Oval.EndSet.Oval
+			Cut 0 0 1.07 0 0 0 0.44 0.5 0.42
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.99 0 0 0 0.38 0.58 0.49
+		}//Template
+		Template
+		{
+			Oval.OvalOpen.Bezel.Oval
+			Cut 0 0 0.86 0 0 0 0.44 0.5 0.42
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.78 0 0 0 0.38 0.58 0.49
+		}//Template
+		Template
+		{
+			Oval.OvalOpen.Claw.Oval
+			Cut 0 0 0.87 0 0 0 0.44 0.5 0.42
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.79 0 0 0 0.38 0.58 0.49
+		}//Template
+		Template
+		{
+			Oval.OvalOpen.EndSet.Oval
+			Cut 0 0 0.87 0 0 0 0.52 0.5 0.42
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.8 0 0 0 0.45 0.49 0.49
+		}//Template
+		Template
+		{
+			Oval.OvalV.Bezel.Oval
+			Cut 0 0 0.87 0 0 0 0.44 0.5 0.42
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.79 0 0 0 0.38 0.58 0.49
+		}//Template
+		Template
+		{
+			Oval.OvalV.Claw.Oval
+			Cut 0 0 0.87 0 0 0 0.44 0.5 0.42
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.8 0 0 0 0.38 0.58 0.49
+		}//Template
+		Template
+		{
+			Oval.OvalV.EndSet.Oval
+			Cut 0 0 0.87 0 0 0 0.54 0.56 0.42
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.8 0 0 0 0.49 0.49 0.45
+		}//Template
+		Template
+		{
+			Oval.Rectangle.Bezel.Oval
+			Cut 0 0 1.05 0 0 0 0.44 0.5 0.42
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.98 0 0 0 0.38 0.58 0.49
+		}//Template
+		Template
+		{
+			Oval.Rectangle.Claw.Oval
+			Cut 0 0 1.05 0 0 0 0.44 0.5 0.42
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.98 0 0 0 0.38 0.58 0.49
+		}//Template
+		Template
+		{
+			Oval.Rectangle.EndSet.Oval
+			Cut 0 0 1.07 0 0 0 0.44 0.5 0.42
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.99 0 0 0 0.38 0.58 0.49
+		}//Template
+		Template
+		{
+			Oval.RectangleOpen.Bezel.Oval
+			Cut 0 0 0.87 0 0 0 0.44 0.5 0.42
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.78 0 0 0 0.38 0.58 0.49
+		}//Template
+		Template
+		{
+			Oval.RectangleOpen.Claw.Oval
+			Cut 0 0 0.87 0 0 0 0.44 0.5 0.42
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.79 0 0 0 0.38 0.58 0.49
+		}//Template
+		Template
+		{
+			Oval.RectangleOpen.EndSet.Oval
+			Cut 0 0 0.87 0 0 0 0.52 0.5 0.42
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.8 0 0 0 0.45 0.49 0.49
+		}//Template
+		Template
+		{
+			Oval.RectangleV.Bezel.Oval
+			Cut 0 0 0.88 0 0 0 0.44 0.5 0.42
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.8 0 0 0 0.38 0.58 0.49
+		}//Template
+		Template
+		{
+			Oval.RectangleV.Claw.Oval
+			Cut 0 0 0.85 0 0 0 0.44 0.5 0.42
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.78 0 0 0 0.38 0.58 0.46
+		}//Template
+		Template
+		{
+			Oval.RectangleV.EndSet.Oval
+			Cut 0 0 0.87 0 0 0 0.54 0.56 0.42
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.8 0 0 0 0.49 0.49 0.45
+		}//Template
+}//RingTemplates

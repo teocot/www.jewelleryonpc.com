@@ -1,0 +1,17 @@
+Material
+{
+	Ambient: Color: 1.0 0.0 0.0 1.0
+	Diffuse: Color: 1.8 0.8 0.8 1.0
+	Emissive: Color: 0.0 0.4 0.0 1.0
+	Specular: Color: 1.5 0.5 0.5 1.0
+	Shininess: 96
+	FrontAndBack: 1032
+    HasTexture true
+    TextureName silver
+}//Material
+
+front and BAck 0x408 is: 1032
+front ?? 0x405 1029
+back ?? 0x404
+
+

@@ -1,0 +1,192 @@
+RingTemplates
+{
+		Template
+		{
+			Princess.Circle.Bezel.Princess
+			Cut 0 0 1.02 0 0 0 0.36 0.36 0.31
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.95 0 0 0 0.4 0.4 0.35
+		}//Template
+		Template
+		{
+			Princess.Circle.Claw.Princess
+			Cut 0 0 0.98 0 0 0 0.33 0.33 0.24
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.92 0 0 0 0.4 0.4 0.38
+		}//Template
+		Template
+		{
+			Princess.Circle.EndSet.Princess
+			Cut 0 0 1.02 0 0 0 0.35 0.35 0.25
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.95 0 0 0 0.4 0.4 0.35
+		}//Template
+		Template
+		{
+			Princess.CircleOpen.Bezel.Princess
+			Cut 0 0 0.81 0 0 0 0.36 0.36 0.35
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.75 0 0 0 0.4 0.4 0.35
+		}//Template
+		Template
+		{
+			Princess.CircleOpen.Claw.Princess
+			Cut 0 0 0.74 0 0 0 0.33 0.33 0.24
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.71 0 0 0 0.4 0.4 0.35
+		}//Template
+		Template
+		{
+			Princess.CircleOpen.EndSet.Princess
+			Cut 0 0 0.82 0 0 0 0.35 0.35 0.25
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.75 0 0 0 0.4 0.4 0.35
+		}//Template
+		Template
+		{
+			Princess.CircleV.Bezel.Princess
+			Cut 0 0 0.85 0 0 0 0.36 0.36 0.35
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.79 0 0 0 0.4 0.4 0.35
+		}//Template
+		Template
+		{
+			Princess.CircleV.Claw.Princess
+			Cut 0 0 0.74 0 0 0 0.33 0.33 0.24
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.71 0 0 0 0.4 0.4 0.35
+		}//Template
+		Template
+		{
+			Princess.CircleV.EndSet.Princess
+			Cut 0 0 0.82 0 0 0 0.35 0.35 0.25
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.76 0 0 0 0.4 0.4 0.35
+		}//Template
+		Template
+		{
+			Princess.Oval.Bezel.Princess
+			Cut 0 0 1.02 0 0 0 0.36 0.36 0.31
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.95 0 0 0 0.4 0.4 0.35
+		}//Template
+		Template
+		{
+			Princess.Oval.Claw.Princess
+			Cut 0 0 0.98 0 0 0 0.33 0.33 0.24
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.92 0 0 0 0.4 0.4 0.38
+		}//Template
+		Template
+		{
+			Princess.Oval.EndSet.Princess
+			Cut 0 0 1.02 0 0 0 0.35 0.35 0.25
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.95 0 0 0 0.4 0.4 0.35
+		}//Template
+		Template
+		{
+			Princess.OvalOpen.Bezel.Princess
+			Cut 0 0 0.82 0 0 0 0.36 0.36 0.35
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.76 0 0 0 0.4 0.4 0.35
+		}//Template
+		Template
+		{
+			Princess.OvalOpen.Claw.Princess
+			Cut 0 0 0.75 0 0 0 0.33 0.33 0.24
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.72 0 0 0 0.4 0.4 0.35
+		}//Template
+		Template
+		{
+			Princess.OvalOpen.EndSet.Princess
+			Cut 0 0 0.82 0 0 0 0.35 0.35 0.25
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.76 0 0 0 0.4 0.4 0.35
+		}//Template
+		Template
+		{
+			Princess.OvalV.Bezel.Princess
+			Cut 0 0 0.85 0 0 0 0.36 0.36 0.35
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.79 0 0 0 0.4 0.4 0.35
+		}//Template
+		Template
+		{
+			Princess.OvalV.Claw.Princess
+			Cut 0 0 0.74 0 0 0 0.33 0.33 0.24
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.71 0 0 0 0.4 0.4 0.35
+		}//Template
+		Template
+		{
+			Princess.OvalV.EndSet.Princess
+			Cut 0 0 0.83 0 0 0 0.35 0.35 0.25
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.77 0 0 0 0.4 0.4 0.35
+		}//Template
+		Template
+		{
+			Princess.Rectangle.Bezel.Princess
+			Cut 0 0 1.02 0 0 0 0.36 0.36 0.31
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.95 0 0 0 0.4 0.4 0.35
+		}//Template
+		Template
+		{
+			Princess.Rectangle.Claw.Princess
+			Cut 0 0 0.98 0 0 0 0.33 0.33 0.24
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.92 0 0 0 0.4 0.4 0.38
+		}//Template
+		Template
+		{
+			Princess.Rectangle.EndSet.Princess
+			Cut 0 0 1.02 0 0 0 0.35 0.35 0.25
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.95 0 0 0 0.4 0.4 0.35
+		}//Template
+		Template
+		{
+			Princess.RectangleOpen.Bezel.Princess
+			Cut 0 0 0.82 0 0 0 0.36 0.36 0.35
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.76 0 0 0 0.4 0.4 0.35
+		}//Template
+		Template
+		{
+			Princess.RectangleOpen.Claw.Princess
+			Cut 0 0 0.75 0 0 0 0.33 0.33 0.24
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.72 0 0 0 0.4 0.4 0.35
+		}//Template
+		Template
+		{
+			Princess.RectangleOpen.EndSet.Princess
+			Cut 0 0 0.82 0 0 0 0.35 0.35 0.25
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.76 0 0 0 0.4 0.4 0.35
+		}//Template
+		Template
+		{
+			Princess.RectangleV.Bezel.Princess
+			Cut 0 0 0.85 0 0 0 0.36 0.36 0.35
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.79 0 0 0 0.4 0.4 0.35
+		}//Template
+		Template
+		{
+			Princess.RectangleV.Claw.Princess
+			Cut 0 0 0.74 0 0 0 0.33 0.33 0.24
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.71 0 0 0 0.4 0.4 0.35
+		}//Template
+		Template
+		{
+			Princess.RectangleV.EndSet.Princess
+			Cut 0 0 0.83 0 0 0 0.35 0.35 0.25
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.77 0 0 0 0.4 0.4 0.35
+		}//Template
+}//RingTemplates

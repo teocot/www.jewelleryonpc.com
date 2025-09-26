@@ -1,0 +1,192 @@
+RingTemplates
+{
+		Template
+		{
+			Marquise.Circle.Bezel.Marquise
+			Cut 0 0 1.01 0 0 90 0.45 0.45 0.61
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.92 0 0 90 0.52 0.49 0.58
+		}//Template
+		Template
+		{
+			Marquise.Circle.Claw.Marquise
+			Cut 0 0 1.01 0 0 90 0.52 0.52 0.7
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.95 0 0 0 0.31 0.29 0.45
+		}//Template
+		Template
+		{
+			Marquise.Circle.EndSet.Marquise
+			Cut 0 0 0.97 0 0 90 0.56 0.47 0.61
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.92 0 0 0 0.29 0.27 0.4
+		}//Template
+		Template
+		{
+			Marquise.CircleOpen.Bezel.Marquise
+			Cut 0 0 0.81 0 0 90 0.55 0.52 0.61
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.71 0 0 0 0.31 1.24 0.58
+		}//Template
+		Template
+		{
+			Marquise.CircleOpen.Claw.Marquise
+			Cut 0 0 0.79 0 0 90 0.52 0.52 0.7
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.74 0 0 0 0.31 0.29 0.45
+		}//Template
+		Template
+		{
+			Marquise.CircleOpen.EndSet.Marquise
+			Cut 0 0 0.78 0 0 90 0.56 0.47 0.61
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.72 0 0 0 0.29 0.27 0.4
+		}//Template
+		Template
+		{
+			Marquise.CircleV.Bezel.Marquise
+			Cut 0 0 0.84 0 0 90 0.55 0.52 0.61
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.75 0 0 0 0.31 1.24 0.58
+		}//Template
+		Template
+		{
+			Marquise.CircleV.Claw.Marquise
+			Cut 0 0 0.82 0 0 90 0.52 0.52 0.7
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.76 0 0 0 0.31 0.29 0.45
+		}//Template
+		Template
+		{
+			Marquise.CircleV.EndSet.Marquise
+			Cut 0 0 0.81 0 0 90 0.56 0.47 0.61
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.75 0 0 0 0.29 0.27 0.4
+		}//Template
+		Template
+		{
+			Marquise.Oval.Bezel.Marquise
+			Cut 0 0 1.01 0 0 90 0.45 0.45 0.61
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.92 0 0 90 0.52 0.49 0.58
+		}//Template
+		Template
+		{
+			Marquise.Oval.Claw.Marquise
+			Cut 0 0 1.01 0 0 90 0.52 0.52 0.7
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.95 0 0 0 0.31 0.29 0.45
+		}//Template
+		Template
+		{
+			Marquise.Oval.EndSet.Marquise
+			Cut 0 0 0.97 0 0 90 0.56 0.47 0.61
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.92 0 0 0 0.29 0.27 0.4
+		}//Template
+		Template
+		{
+			Marquise.OvalOpen.Bezel.Marquise
+			Cut 0 0 0.81 0 0 90 0.55 0.52 0.61
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.72 0 0 0 0.31 1.24 0.58
+		}//Template
+		Template
+		{
+			Marquise.OvalOpen.Claw.Marquise
+			Cut 0 0 0.82 0 0 90 0.52 0.52 0.7
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.76 0 0 0 0.31 0.29 0.45
+		}//Template
+		Template
+		{
+			Marquise.OvalOpen.EndSet.Marquise
+			Cut 0 0 0.78 0 0 90 0.56 0.47 0.61
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.73 0 0 0 0.29 0.27 0.4
+		}//Template
+		Template
+		{
+			Marquise.OvalV.Bezel.Marquise
+			Cut 0 0 0.84 0 0 90 0.55 0.52 0.61
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.75 0 0 0 0.31 1.24 0.58
+		}//Template
+		Template
+		{
+			Marquise.OvalV.Claw.Marquise
+			Cut 0 0 0.82 0 0 90 0.52 0.52 0.7
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.76 0 0 0 0.31 0.29 0.45
+		}//Template
+		Template
+		{
+			Marquise.OvalV.EndSet.Marquise
+			Cut 0 0 0.81 0 0 90 0.56 0.47 0.61
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.75 0 0 0 0.29 0.27 0.4
+		}//Template
+		Template
+		{
+			Marquise.Rectangle.Bezel.Marquise
+			Cut 0 0 1.01 0 0 90 0.45 0.45 0.61
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.92 0 0 90 0.52 0.49 0.58
+		}//Template
+		Template
+		{
+			Marquise.Rectangle.Claw.Marquise
+			Cut 0 0 1.01 0 0 90 0.52 0.52 0.7
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.95 0 0 0 0.31 0.29 0.45
+		}//Template
+		Template
+		{
+			Marquise.Rectangle.EndSet.Marquise
+			Cut 0 0 0.97 0 0 90 0.56 0.47 0.61
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.92 0 0 0 0.29 0.27 0.4
+		}//Template
+		Template
+		{
+			Marquise.RectangleOpen.Bezel.Marquise
+			Cut 0 0 0.81 0 0 90 0.55 0.52 0.61
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.72 0 0 0 0.31 1.24 0.58
+		}//Template
+		Template
+		{
+			Marquise.RectangleOpen.Claw.Marquise
+			Cut 0 0 0.82 0 0 90 0.52 0.52 0.7
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.76 0 0 0 0.31 0.29 0.45
+		}//Template
+		Template
+		{
+			Marquise.RectangleOpen.EndSet.Marquise
+			Cut 0 0 0.78 0 0 90 0.56 0.47 0.61
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.73 0 0 0 0.29 0.27 0.4
+		}//Template
+		Template
+		{
+			Marquise.RectangleV.Bezel.Marquise
+			Cut 0 0 0.84 0 0 90 0.55 0.52 0.61
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.75 0 0 0 0.31 1.24 0.58
+		}//Template
+		Template
+		{
+			Marquise.RectangleV.Claw.Marquise
+			Cut 0 0 0.82 0 0 90 0.52 0.52 0.7
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.76 0 0 0 0.31 0.29 0.45
+		}//Template
+		Template
+		{
+			Marquise.RectangleV.EndSet.Marquise
+			Cut 0 0 0.8 0 0 90 0.56 0.47 0.61
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.74 0 0 0 0.29 0.27 0.4
+		}//Template
+}//RingTemplates

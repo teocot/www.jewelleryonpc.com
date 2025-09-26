@@ -1,0 +1,192 @@
+RingTemplates
+{
+		Template
+		{
+			PearShape.Circle.Bezel.PearShape
+			Cut 0 -0.17 0.97 0 0 270 0.47 0.43 0.34
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 -0.16 0.91 0 0 270 0.52 0.45 0.49
+		}//Template
+		Template
+		{
+			PearShape.Circle.Claw.PearShape
+			Cut 0 -0.08 0.96 0 0 270 0.47 0.43 0.34
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.91 0 0 88 0.31 0.31 0.34
+		}//Template
+		Template
+		{
+			PearShape.Circle.EndSet.PearShape
+			Cut 0 0.13 1.01 0 0 90 0.47 0.47 0.34
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.94 0 0 90 0.35 0.35 0.45
+		}//Template
+		Template
+		{
+			PearShape.CircleOpen.Bezel.PearShape
+			Cut 0 -0.17 0.78 0 0 270 0.47 0.43 0.34
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 -0.16 0.7 0 0 270 0.52 0.45 0.49
+		}//Template
+		Template
+		{
+			PearShape.CircleOpen.Claw.PearShape
+			Cut 0 -0.08 0.76 0 0 270 0.47 0.43 0.34
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.71 0 0 88 0.31 0.31 0.34
+		}//Template
+		Template
+		{
+			PearShape.CircleOpen.EndSet.PearShape
+			Cut 0 0.13 0.82 0 0 90 0.47 0.47 0.34
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.75 0 0 90 0.35 0.35 0.45
+		}//Template
+		Template
+		{
+			PearShape.CircleV.Bezel.PearShape
+			Cut 0 -0.17 0.82 0 0 270 0.47 0.43 0.34
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 -0.16 0.74 0 0 270 0.52 0.45 0.49
+		}//Template
+		Template
+		{
+			PearShape.CircleV.Claw.PearShape
+			Cut 0 -0.08 0.79 0 0 270 0.47 0.43 0.34
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.74 0 0 88 0.31 0.31 0.34
+		}//Template
+		Template
+		{
+			PearShape.CircleV.EndSet.PearShape
+			Cut 0 0.13 0.82 0 0 90 0.47 0.47 0.34
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.75 0 0 90 0.35 0.35 0.45
+		}//Template
+		Template
+		{
+			PearShape.Oval.Bezel.PearShape
+			Cut 0 -0.17 0.97 0 0 270 0.47 0.43 0.34
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 -0.16 0.91 0 0 270 0.52 0.45 0.49
+		}//Template
+		Template
+		{
+			PearShape.Oval.Claw.PearShape
+			Cut 0 -0.08 0.96 0 0 270 0.47 0.43 0.34
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.91 0 0 88 0.31 0.31 0.34
+		}//Template
+		Template
+		{
+			PearShape.Oval.EndSet.PearShape
+			Cut 0 0.13 1.01 0 0 90 0.47 0.47 0.34
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.94 0 0 90 0.35 0.35 0.45
+		}//Template
+		Template
+		{
+			PearShape.OvalOpen.Bezel.PearShape
+			Cut 0 -0.17 0.78 0 0 270 0.47 0.43 0.34
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 -0.16 0.71 0 0 270 0.52 0.45 0.49
+		}//Template
+		Template
+		{
+			PearShape.OvalOpen.Claw.PearShape
+			Cut 0 -0.08 0.77 0 0 270 0.47 0.43 0.34
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.72 0 0 88 0.31 0.31 0.34
+		}//Template
+		Template
+		{
+			PearShape.OvalOpen.EndSet.PearShape
+			Cut 0 0.13 0.82 0 0 90 0.47 0.47 0.34
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.75 0 0 90 0.35 0.35 0.45
+		}//Template
+		Template
+		{
+			PearShape.OvalV.Bezel.PearShape
+			Cut 0 -0.17 0.82 0 0 270 0.47 0.43 0.34
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 -0.16 0.74 0 0 270 0.52 0.45 0.49
+		}//Template
+		Template
+		{
+			PearShape.OvalV.Claw.PearShape
+			Cut 0 -0.08 0.81 0 0 270 0.47 0.43 0.34
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.76 0 0 88 0.31 0.31 0.34
+		}//Template
+		Template
+		{
+			PearShape.OvalV.EndSet.PearShape
+			Cut 0 0.13 0.83 0 0 90 0.47 0.47 0.34
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.76 0 0 90 0.35 0.35 0.45
+		}//Template
+		Template
+		{
+			PearShape.Rectangle.Bezel.PearShape
+			Cut 0 -0.17 0.97 0 0 270 0.47 0.43 0.34
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 -0.16 0.91 0 0 270 0.52 0.45 0.49
+		}//Template
+		Template
+		{
+			PearShape.Rectangle.Claw.PearShape
+			Cut 0 -0.08 0.96 0 0 270 0.47 0.43 0.34
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.91 0 0 88 0.31 0.31 0.34
+		}//Template
+		Template
+		{
+			PearShape.Rectangle.EndSet.PearShape
+			Cut 0 0.13 1.01 0 0 90 0.47 0.47 0.34
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.94 0 0 90 0.35 0.35 0.45
+		}//Template
+		Template
+		{
+			PearShape.RectangleOpen.Bezel.PearShape
+			Cut 0 -0.17 0.78 0 0 270 0.47 0.43 0.34
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 -0.16 0.71 0 0 270 0.52 0.45 0.49
+		}//Template
+		Template
+		{
+			PearShape.RectangleOpen.Claw.PearShape
+			Cut 0 -0.08 0.79 0 0 270 0.47 0.43 0.34
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.73 0 0 88 0.31 0.31 0.34
+		}//Template
+		Template
+		{
+			PearShape.RectangleOpen.EndSet.PearShape
+			Cut 0 0.13 0.82 0 0 90 0.47 0.47 0.34
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.75 0 0 90 0.35 0.35 0.45
+		}//Template
+		Template
+		{
+			PearShape.RectangleV.Bezel.PearShape
+			Cut 0 -0.17 0.82 0 0 270 0.47 0.43 0.34
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 -0.16 0.74 0 0 270 0.52 0.45 0.49
+		}//Template
+		Template
+		{
+			PearShape.RectangleV.Claw.PearShape
+			Cut 0 -0.08 0.79 0 0 270 0.47 0.43 0.34
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.74 0 0 88 0.31 0.31 0.34
+		}//Template
+		Template
+		{
+			PearShape.RectangleV.EndSet.PearShape
+			Cut 0 0.13 0.83 0 0 90 0.47 0.47 0.34
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.76 0 0 90 0.35 0.35 0.45
+		}//Template
+}//RingTemplates

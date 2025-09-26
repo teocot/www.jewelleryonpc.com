@@ -1,0 +1,185 @@
+RingTemplates
+{
+		Template
+		{
+			Cushion.Circle.Bezel.Cushion
+			Cut 0 0 1.01 0 0 0 0.41 0.41 0.4
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.93 0 0 360 0.42 0.49 0.36
+		}//Template
+		Template
+		{
+			Cushion.Circle.Claw.Cushion
+			Cut 0 0 1.05 0 0 0 0.43 0.43 0.43
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.96 0 0 360 0.43 0.43 0.36
+		}//Template
+		Template
+		{
+			Cushion.Circle.EndSet.Cushion
+			Cut 0 0 1.05 0 0 0 0.43 0.43 0.43
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.96 0 0 360 0.43 0.43 0.36
+		}//Template
+		Template
+		{
+			Cushion.CircleOpen.Bezel.Cushion
+			Cut 0 0 0.79 0 0 0 0.41 0.41 0.4
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.73 0 0 360 0.4 0.47 0.36
+		}//Template
+		Template
+		{
+			Cushion.CircleOpen.Claw.Cushion
+			Cut 0 0 0.84 0 0 0 0.43 0.43 0.43
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.76 0 0 360 0.43 0.43 0.36
+		}//Template
+		Template
+		{
+			Cushion.CircleOpen.EndSet.Cushion
+			Cut 0 0 0.79 0 0 0 0.41 0.41 0.4
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.73 0 0 360 0.4 0.47 0.36
+		}//Template
+		Template
+		{
+			Cushion.CircleV.Bezel.Cushion
+			Cut 0 0 0.8 0 0 0 0.43 0.43 0.43
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.74 0 0 360 0.43 0.46 0.36
+		}//Template
+		Template
+		{
+			Cushion.CircleV.Claw.Cushion
+			Cut 0 0 0.86 0 0 0 0.43 0.43 0.43
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.77 0 0 360 0.4 0.47 0.36
+		}//Template
+		Template
+		{
+			Cushion.CircleV.EndSet.Cushion
+			Cut 0 0 0.84 0 0 0 0.43 0.38 0.42
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.76 0 0 0 0.4 0.61 0.36
+		}//Template
+		Template
+		{
+			Cushion.Oval.Bezel.Cushion
+			Cut 0 0 1.01 0 0 0 0.41 0.41 0.4
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.93 0 0 360 0.42 0.49 0.36
+		}//Template
+		Template
+		{
+			Cushion.Oval.Claw.Cushion
+			Cut 0 0 1.05 0 0 0 0.43 0.43 0.43
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.96 0 0 360 0.43 0.43 0.36
+		}//Template
+		Template
+		{
+			Cushion.Oval.EndSet.Cushion
+			Cut 0 0 1.05 0 0 0 0.43 0.43 0.43
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.96 0 0 360 0.43 0.43 0.36
+		}//Template
+		Template
+		{
+			Cushion.OvalOpen.Bezel.Cushion
+			Cut 0 0 0.79 0 0 0 0.41 0.41 0.4
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.73 0 0 360 0.4 0.47 0.36
+		}//Template
+		Template
+		{
+			Cushion.OvalOpen.Claw.Cushion
+			Cut 0 0 0.85 0 0 0 0.43 0.43 0.43
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.77 0 0 360 0.43 0.43 0.36
+		}//Template
+		Template
+		{
+			Cushion.OvalV.Bezel.Cushion
+			Cut 0 0 0.8 0 0 0 0.43 0.43 0.4
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.74 0 0 360 0.43 0.48 0.36
+		}//Template
+		Template
+		{
+			Cushion.OvalV.Claw.Cushion
+			Cut 0 0 0.87 0 0 0 0.43 0.43 0.43
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.78 0 0 360 0.4 0.47 0.36
+		}//Template
+		Template
+		{
+			Cushion.OvalV.EndSet.Cushion
+			Cut 0 0 0.84 0 0 0 0.43 0.38 0.42
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.76 0 0 0 0.4 0.61 0.36
+		}//Template
+		Template
+		{
+			Cushion.Rectangle.Bezel.Cushion
+			Cut 0 0 1.01 0 0 0 0.41 0.41 0.4
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.93 0 0 360 0.42 0.49 0.36
+		}//Template
+		Template
+		{
+			Cushion.Rectangle.Claw.Cushion
+			Cut 0 0 1.05 0 0 0 0.43 0.43 0.43
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.96 0 0 360 0.43 0.43 0.36
+		}//Template
+		Template
+		{
+			Cushion.Rectangle.EndSet.Cushion
+			Cut 0 0 1.05 0 0 0 0.43 0.43 0.43
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.96 0 0 360 0.43 0.43 0.36
+		}//Template
+		Template
+		{
+			Cushion.RectangleOpen.Bezel.Cushion
+			Cut 0 0 0.79 0 0 0 0.41 0.41 0.4
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.73 0 0 360 0.4 0.47 0.36
+		}//Template
+		Template
+		{
+			Cushion.RectangleOpen.Claw.Cushion
+			Cut 0 0 0.85 0 0 0 0.43 0.43 0.43
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.77 0 0 360 0.43 0.43 0.36
+		}//Template
+		Template
+		{
+			Cushion.RectangleOpen.EndSet.Cushion
+			Cut 0 0 0.84 0 0 0 0.43 0.38 0.42
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.76 0 0 0 0.4 0.61 0.36
+		}//Template
+		Template
+		{
+			Cushion.RectangleV.Bezel.Cushion
+			Cut 0 0 0.8 0 0 0 0.43 0.43 0.4
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.74 0 0 360 0.43 0.48 0.36
+		}//Template
+		Template
+		{
+			Cushion.RectangleV.Claw.Cushion
+			Cut 0 0 0.87 0 0 0 0.43 0.43 0.43
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.78 0 0 360 0.4 0.47 0.36
+		}//Template
+		Template
+		{
+			Cushion.RectangleV.EndSet.Cushion
+			Cut 0 0 0.84 0 0 0 0.43 0.38 0.42
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.76 0 0 0 0.4 0.61 0.36
+		}//Template
+}//RingTemplates

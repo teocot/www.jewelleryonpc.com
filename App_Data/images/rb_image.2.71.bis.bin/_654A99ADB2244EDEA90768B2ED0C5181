@@ -1,0 +1,150 @@
+RingTemplates
+{
+		Template
+		{
+			EmeraldTransversal.Circle.Bezel.EmeraldTransversal
+			Cut 0 0 1.02 0 0 90 0.4 0.32 0.47
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.96 0 0 0 0.34 0.45 0.49
+		}//Template
+		Template
+		{
+			EmeraldTransversal.CircleOpen.Bezel.EmeraldTransversal
+			Cut 0 0 0.83 0 0 90 0.4 0.32 0.47
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.77 0 0 0 0.34 0.45 0.49
+		}//Template
+		Template
+		{
+			EmeraldTransversal.CircleOpen.Claw.EmeraldTransversal
+			Cut 0 0 0.81 0 0 90 0.4 0.32 0.47
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.76 0 0 0 0.34 0.45 0.49
+		}//Template
+		Template
+		{
+			EmeraldTransversal.CircleOpen.EndSet.EmeraldTransversal
+			Cut 0 0 0.8 0 0 90 0.4 0.32 0.47
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.76 0 0 0 0.34 0.45 0.49
+		}//Template
+		Template
+		{
+			EmeraldTransversal.CircleV.Bezel.EmeraldTransversal
+			Cut 0 0 0.84 0 0 90 0.4 0.32 0.47
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.78 0 0 0 0.34 0.45 0.49
+		}//Template
+		Template
+		{
+			EmeraldTransversal.CircleV.Claw.EmeraldTransversal
+			Cut 0 0 0.87 0 0 90 0.4 0.32 0.42
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.81 0 0 0 0.34 0.45 0.56
+		}//Template
+		Template
+		{
+			EmeraldTransversal.CircleV.EndSet.EmeraldTransversal
+			Cut 0 0 0.87 0 0 90 0.4 0.32 0.42
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.81 0 0 0 0.34 0.45 0.56
+		}//Template
+		Template
+		{
+			EmeraldTransversal.Oval.Bezel.EmeraldTransversal
+			Cut 0 0 1.02 0 0 90 0.4 0.32 0.47
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.96 0 0 0 0.34 0.45 0.49
+		}//Template
+		Template
+		{
+			EmeraldTransversal.OvalOpen.Bezel.EmeraldTransversal
+			Cut 0 0 0.83 0 0 90 0.4 0.32 0.47
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.77 0 0 0 0.34 0.45 0.49
+		}//Template
+		Template
+		{
+			EmeraldTransversal.OvalOpen.Claw.EmeraldTransversal
+			Cut 0 0 0.81 0 0 90 0.4 0.32 0.47
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.77 0 0 0 0.34 0.45 0.49
+		}//Template
+		Template
+		{
+			EmeraldTransversal.OvalOpen.EndSet.EmeraldTransversal
+			Cut 0 0 0.81 0 0 90 0.4 0.32 0.47
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.77 0 0 0 0.34 0.45 0.49
+		}//Template
+		Template
+		{
+			EmeraldTransversal.OvalV.Bezel.EmeraldTransversal
+			Cut 0 0 0.84 0 0 90 0.4 0.32 0.47
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.8 0 0 0 0.34 0.45 0.49
+		}//Template
+		Template
+		{
+			EmeraldTransversal.OvalV.Claw.EmeraldTransversal
+			Cut 0 0 0.84 0 0 90 0.4 0.32 0.47
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.8 0 0 0 0.34 0.45 0.49
+		}//Template
+		Template
+		{
+			EmeraldTransversal.OvalV.EndSet.EmeraldTransversal
+			Cut 0 0 0.84 0 0 90 0.4 0.32 0.47
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.79 0 0 0 0.34 0.45 0.49
+		}//Template
+		Template
+		{
+			EmeraldTransversal.Rectangle.Bezel.EmeraldTransversal
+			Cut 0 0 1.02 0 0 90 0.4 0.32 0.47
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.96 0 0 0 0.34 0.45 0.49
+		}//Template
+		Template
+		{
+			EmeraldTransversal.RectangleOpen.Bezel.EmeraldTransversal
+			Cut 0 0 0.83 0 0 90 0.4 0.32 0.47
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.77 0 0 0 0.34 0.45 0.49
+		}//Template
+		Template
+		{
+			EmeraldTransversal.RectangleOpen.Claw.EmeraldTransversal
+			Cut 0 0 0.81 0 0 90 0.4 0.32 0.47
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.77 0 0 0 0.34 0.45 0.49
+		}//Template
+		Template
+		{
+			EmeraldTransversal.RectangleOpen.EndSet.EmeraldTransversal
+			Cut 0 0 0.81 0 0 90 0.4 0.32 0.47
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.77 0 0 0 0.34 0.45 0.49
+		}//Template
+		Template
+		{
+			EmeraldTransversal.RectangleV.Bezel.EmeraldTransversal
+			Cut 0 0 0.85 0 0 90 0.4 0.32 0.47
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.79 0 0 0 0.34 0.45 0.49
+		}//Template
+		Template
+		{
+			EmeraldTransversal.RectangleV.Claw.EmeraldTransversal
+			Cut 0 0 0.84 0 0 90 0.4 0.32 0.47
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.8 0 0 0 0.34 0.45 0.49
+		}//Template
+		Template
+		{
+			EmeraldTransversal.RectangleV.EndSet.EmeraldTransversal
+			Cut 0 0 0.83 0 0 90 0.4 0.32 0.47
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.79 0 0 0 0.34 0.45 0.49
+		}//Template
+}//RingTemplates

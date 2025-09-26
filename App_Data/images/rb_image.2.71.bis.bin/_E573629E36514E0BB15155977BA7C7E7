@@ -1,0 +1,60 @@
+next
+LogName abagraph
+LogFile log/abagraph.log
+LogLevel DEBUG
+next
+LogName tabring
+LogFile log/tabring.log
+LogLevel DEBUG
+next
+LogName utillib
+LogFile log/utillib.log
+LogLevel DEBUG
+next
+LogName utillibtest
+LogFile log/utillibtest.log
+LogLevel DEBUG
+next
+LogName memorylib
+LogFile log/memorylib.log
+LogLevel DEBUG
+next
+LogName memorylibtest
+LogFile log/memorylibtest.log
+LogLevel DEBUG
+next
+LogName objectlib
+LogFile log/objectlib.log
+LogLevel ERROR
+next
+LogName objectlibtest
+LogFile log/objectlibtest.log
+LogLevel DEBUG
+next
+LogName direct3dlib
+LogFile log/direct3dlib.log
+LogLevel DEBUG
+next
+LogName direct3dlibtest
+LogFile log/direct3dlibtest.log
+LogLevel DEBUG
+next
+LogName pipelinelib
+LogFile log/pipelinelib.log
+LogLevel DEBUG
+next
+LogName pipelinelibtest
+LogFile log/pipelinelibtest.log
+LogLevel DEBUG
+next
+LogName commandlib
+LogFile log/commandlib.log
+LogLevel DEBUG
+next
+LogName commandlibtest
+LogFile log/commandlibtest.log
+LogLevel DEBUG
+
+
+if you want to add, do it at the beginning of the file
+I don't know why at the end doesn't work.

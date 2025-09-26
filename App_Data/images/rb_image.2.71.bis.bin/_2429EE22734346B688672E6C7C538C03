@@ -1,0 +1,192 @@
+RingTemplates
+{
+		Template
+		{
+			Brilliant.Circle.Bezel.Brilliant
+			Cut 0 0 0.95 0 0 0 0.43 0.38 0.34
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.89 0 0 360 0.45 0.4 0.38
+		}//Template
+		Template
+		{
+			Brilliant.Circle.Claw.Brilliant
+			Cut 0 0 0.83 0 0 0 0.43 0.38 0.34
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.76 0 0 360 0.39 0.4 0.34
+		}//Template
+		Template
+		{
+			Brilliant.Circle.EndSet.Brilliant
+			Cut 0 0 1.06 0 0 0 0.4 0.4 0.34
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.96 0 0 360 0.45 0.49 0.45
+		}//Template
+		Template
+		{
+			Brilliant.CircleOpen.Bezel.Brilliant
+			Cut 0 0 0.78 0 0 0 0.43 0.38 0.34
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.72 0 0 360 0.45 0.4 0.38
+		}//Template
+		Template
+		{
+			Brilliant.CircleOpen.Claw.Brilliant
+			Cut 0 0 0.83 0 0 0 0.43 0.43 0.34
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.76 0 0 360 0.4 0.4 0.34
+		}//Template
+		Template
+		{
+			Brilliant.CircleOpen.EndSet.Brilliant
+			Cut 0 0 0.86 0 0 0 0.4 0.4 0.34
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.77 0 0 360 0.45 0.49 0.45
+		}//Template
+		Template
+		{
+			Brilliant.CircleV.Bezel.Brilliant
+			Cut 0 0 0.81 0 0 0 0.43 0.43 0.34
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.74 0 0 360 0.45 0.45 0.38
+		}//Template
+		Template
+		{
+			Brilliant.CircleV.Claw.Brilliant
+			Cut 0 0 0.83 0 0 0 0.4 0.4 0.34
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.76 0 0 360 0.39 0.4 0.34
+		}//Template
+		Template
+		{
+			Brilliant.CircleV.EndSet.Brilliant
+			Cut 0 0 0.89 0 0 0 0.4 0.4 0.34
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.79 0 0 360 0.45 0.49 0.45
+		}//Template
+		Template
+		{
+			Brilliant.Oval.Bezel.Brilliant
+			Cut 0 0 0.97 0 0 0 0.43 0.38 0.34
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.91 0 0 360 0.45 0.4 0.38
+		}//Template
+		Template
+		{
+			Brilliant.Oval.Claw.Brilliant
+			Cut 0 0 0.83 0 0 0 0.43 0.38 0.34
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.76 0 0 360 0.39 0.4 0.34
+		}//Template
+		Template
+		{
+			Brilliant.Oval.EndSet.Brilliant
+			Cut 0 0 1.06 0 0 0 0.4 0.4 0.34
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.96 0 0 360 0.45 0.49 0.45
+		}//Template
+		Template
+		{
+			Brilliant.OvalOpen.Bezel.Brilliant
+			Cut 0 0 0.79 0 0 0 0.43 0.38 0.34
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.73 0 0 360 0.45 0.4 0.38
+		}//Template
+		Template
+		{
+			Brilliant.OvalOpen.Claw.Brilliant
+			Cut 0 0 0.83 0 0 0 0.43 0.43 0.34
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.76 0 0 360 0.39 0.4 0.34
+		}//Template
+		Template
+		{
+			Brilliant.OvalOpen.EndSet.Brilliant
+			Cut 0 0 0.86 0 0 0 0.4 0.4 0.34
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.78 0 0 360 0.45 0.49 0.45
+		}//Template
+		Template
+		{
+			Brilliant.OvalV.Bezel.Brilliant
+			Cut 0 0 0.82 0 0 0 0.43 0.38 0.34
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.76 0 0 360 0.45 0.4 0.38
+		}//Template
+		Template
+		{
+			Brilliant.OvalV.Claw.Brilliant
+			Cut 0 0 0.83 0 0 0 0.43 0.38 0.34
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.76 0 0 360 0.39 0.4 0.34
+		}//Template
+		Template
+		{
+			Brilliant.OvalV.EndSet.Brilliant
+			Cut 0 0 0.89 0 0 0 0.4 0.4 0.34
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.79 0 0 360 0.45 0.49 0.45
+		}//Template
+		Template
+		{
+			Brilliant.Rectangle.Bezel.Brilliant
+			Cut 0 0 0.97 0 0 0 0.43 0.38 0.34
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.91 0 0 360 0.45 0.4 0.38
+		}//Template
+		Template
+		{
+			Brilliant.Rectangle.Claw.Brilliant
+			Cut 0 0 0.83 0 0 0 0.43 0.38 0.34
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.76 0 0 360 0.39 0.4 0.34
+		}//Template
+		Template
+		{
+			Brilliant.Rectangle.EndSet.Brilliant
+			Cut 0 0 1.07 0 0 0 0.4 0.4 0.34
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.97 0 0 360 0.45 0.49 0.45
+		}//Template
+		Template
+		{
+			Brilliant.RectangleOpen.Bezel.Brilliant
+			Cut 0 0 0.79 0 0 0 0.43 0.38 0.34
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.73 0 0 360 0.45 0.4 0.38
+		}//Template
+		Template
+		{
+			Brilliant.RectangleOpen.Claw.Brilliant
+			Cut 0 0 0.83 0 0 0 0.43 0.38 0.34
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.76 0 0 360 0.39 0.4 0.34
+		}//Template
+		Template
+		{
+			Brilliant.RectangleOpen.EndSet.Brilliant
+			Cut 0 0 0.89 0 0 0 0.4 0.4 0.34
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.79 0 0 360 0.45 0.49 0.45
+		}//Template
+		Template
+		{
+			Brilliant.RectangleV.Bezel.Brilliant
+			Cut 0 0 0.82 0 0 0 0.43 0.38 0.34
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.76 0 0 360 0.45 0.4 0.38
+		}//Template
+		Template
+		{
+			Brilliant.RectangleV.Claw.Brilliant
+			Cut 0 0 0.83 0 0 0 0.43 0.38 0.34
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.76 0 0 360 0.39 0.4 0.34
+		}//Template
+		Template
+		{
+			Brilliant.RectangleV.EndSet.Brilliant
+			Cut 0 0 0.89 0 0 0 0.4 0.4 0.34
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.79 0 0 360 0.45 0.49 0.45
+		}//Template
+}//RingTemplates

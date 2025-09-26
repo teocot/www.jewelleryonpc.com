@@ -1,0 +1,80 @@
+RingTemplates
+{
+		Template
+		{
+			EmeraldLong.Circle.Bezel.EmeraldLong
+			Cut 0 0 0.96 0 0 0 0.33 0.31 0.31
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.9 0 0 0 0.38 0.36 0.4
+		}//Template
+		Template
+		{
+			EmeraldLong.CircleOpen.Bezel.EmeraldLong
+			Cut 0 0 0.77 0 0 0 0.33 0.31 0.31
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.71 0 0 0 0.38 0.36 0.4
+		}//Template
+		Template
+		{
+			EmeraldLong.CircleV.Bezel.EmeraldLong
+			Cut 0 0 0.77 0 0 0 0.33 0.31 0.31
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.72 0 0 0 0.38 0.36 0.4
+		}//Template
+		Template
+		{
+			EmeraldLong.CircleV.Claw.EmeraldLong
+			Cut 0 0 0.84 0 0 0 0.44 0.5 0.42
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.8 0 0 0 0.58 0.49 0.56
+		}//Template
+		Template
+		{
+			EmeraldLong.CircleV.EndSet.EmeraldLong
+			Cut 0 0 0.76 0 0 0 0.31 0.31 0.31
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.72 0 0 0 0.38 0.36 0.4
+		}//Template
+		Template
+		{
+			EmeraldLong.Oval.Bezel.EmeraldLong
+			Cut 0 0 0.97 0 0 0 0.33 0.31 0.31
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.91 0 0 0 0.38 0.36 0.4
+		}//Template
+		Template
+		{
+			EmeraldLong.OvalOpen.Bezel.EmeraldLong
+			Cut 0 0 0.8 0 0 0 0.33 0.31 0.31
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.73 0 0 0 0.38 0.36 0.4
+		}//Template
+		Template
+		{
+			EmeraldLong.OvalV.Bezel.EmeraldLong
+			Cut 0 0 0.81 0 0 0 0.33 0.31 0.31
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.75 0 0 0 0.38 0.36 0.4
+		}//Template
+		Template
+		{
+			EmeraldLong.Rectangle.Bezel.EmeraldLong
+			Cut 0 0 0.98 0 0 0 0.33 0.31 0.31
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.92 0 0 0 0.38 0.36 0.4
+		}//Template
+		Template
+		{
+			EmeraldLong.RectangleOpen.Bezel.EmeraldLong
+			Cut 0 0 0.79 0 0 0 0.33 0.31 0.31
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.73 0 0 0 0.38 0.36 0.4
+		}//Template
+		Template
+		{
+			EmeraldLong.RectangleV.Bezel.EmeraldLong
+			Cut 0 0 0.79 0 0 0 0.33 0.31 0.31
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.74 0 0 0 0.38 0.36 0.4
+		}//Template
+}//RingTemplates

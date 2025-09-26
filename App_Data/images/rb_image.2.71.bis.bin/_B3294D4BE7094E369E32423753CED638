@@ -1,0 +1,192 @@
+RingTemplates
+{
+		Template
+		{
+			Radiant.Circle.Bezel.Radiant
+			Cut 0 0 1.02 0 0 0 0.35 0.35 0.34
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.96 0 0 0 0.4 0.4 0.4
+		}//Template
+		Template
+		{
+			Radiant.Circle.Claw.Radiant
+			Cut 0 0 1.03 0 0 0 0.38 0.38 0.33
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.96 0 0 360 0.43 0.43 0.36
+		}//Template
+		Template
+		{
+			Radiant.Circle.EndSet.Radiant
+			Cut 0 0 1.07 0 0 0 0.38 0.38 0.42
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 1.02 0 0 0 0.4 0.47 0.56
+		}//Template
+		Template
+		{
+			Radiant.CircleOpen.Bezel.Radiant
+			Cut 0 0 0.79 0 0 0 0.35 0.35 0.34
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.74 0 0 0 0.4 0.4 0.4
+		}//Template
+		Template
+		{
+			Radiant.CircleOpen.Claw.Radiant
+			Cut 0 0 0.84 0 0 0 0.38 0.38 0.36
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.77 0 0 360 0.4 0.4 0.36
+		}//Template
+		Template
+		{
+			Radiant.CircleOpen.EndSet.Radiant
+			Cut 0 0 0.87 0 0 0 0.38 0.38 0.42
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.8 0 0 0 0.4 0.47 0.56
+		}//Template
+		Template
+		{
+			Radiant.CircleV.Bezel.Radiant
+			Cut 0 0 0.8 0 0 0 0.35 0.35 0.34
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.75 0 0 0 0.4 0.4 0.4
+		}//Template
+		Template
+		{
+			Radiant.CircleV.Claw.Radiant
+			Cut 0 0 0.84 0 0 0 0.38 0.38 0.36
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.77 0 0 360 0.4 0.4 0.36
+		}//Template
+		Template
+		{
+			Radiant.CircleV.EndSet.Radiant
+			Cut 0 0 0.88 0 0 0 0.38 0.38 0.42
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.81 0 0 0 0.4 0.47 0.56
+		}//Template
+		Template
+		{
+			Radiant.Oval.Bezel.Radiant
+			Cut 0 0 1.02 0 0 0 0.35 0.35 0.34
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.96 0 0 0 0.4 0.4 0.4
+		}//Template
+		Template
+		{
+			Radiant.Oval.Claw.Radiant
+			Cut 0 0 1.04 0 0 0 0.38 0.38 0.33
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.96 0 0 360 0.43 0.43 0.36
+		}//Template
+		Template
+		{
+			Radiant.Oval.EndSet.Radiant
+			Cut 0 0 1.07 0 0 0 0.38 0.38 0.42
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 1.02 0 0 0 0.4 0.47 0.56
+		}//Template
+		Template
+		{
+			Radiant.OvalOpen.Bezel.Radiant
+			Cut 0 0 0.8 0 0 0 0.35 0.35 0.34
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.75 0 0 0 0.4 0.4 0.4
+		}//Template
+		Template
+		{
+			Radiant.OvalOpen.Claw.Radiant
+			Cut 0 0 0.85 0 0 0 0.38 0.38 0.36
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.78 0 0 360 0.4 0.4 0.36
+		}//Template
+		Template
+		{
+			Radiant.OvalOpen.EndSet.Radiant
+			Cut 0 0 0.88 0 0 0 0.38 0.38 0.42
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.81 0 0 0 0.4 0.47 0.56
+		}//Template
+		Template
+		{
+			Radiant.OvalV.Bezel.Radiant
+			Cut 0 0 0.81 0 0 0 0.35 0.35 0.34
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.76 0 0 0 0.4 0.4 0.4
+		}//Template
+		Template
+		{
+			Radiant.OvalV.Claw.Radiant
+			Cut 0 0 0.85 0 0 0 0.38 0.38 0.36
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.78 0 0 360 0.4 0.4 0.36
+		}//Template
+		Template
+		{
+			Radiant.OvalV.EndSet.Radiant
+			Cut 0 0 0.88 0 0 0 0.38 0.38 0.42
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.81 0 0 0 0.4 0.47 0.56
+		}//Template
+		Template
+		{
+			Radiant.Rectangle.Bezel.Radiant
+			Cut 0 0 1.02 0 0 0 0.35 0.35 0.34
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.96 0 0 0 0.4 0.4 0.4
+		}//Template
+		Template
+		{
+			Radiant.Rectangle.Claw.Radiant
+			Cut 0 0 1.04 0 0 0 0.38 0.38 0.33
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.96 0 0 360 0.43 0.43 0.36
+		}//Template
+		Template
+		{
+			Radiant.Rectangle.EndSet.Radiant
+			Cut 0 0 1.07 0 0 0 0.38 0.38 0.42
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 1.02 0 0 0 0.4 0.47 0.56
+		}//Template
+		Template
+		{
+			Radiant.RectangleOpen.Bezel.Radiant
+			Cut 0 0 0.8 0 0 0 0.35 0.35 0.34
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.75 0 0 0 0.4 0.4 0.4
+		}//Template
+		Template
+		{
+			Radiant.RectangleOpen.Claw.Radiant
+			Cut 0 0 0.85 0 0 0 0.38 0.38 0.36
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.78 0 0 360 0.4 0.4 0.36
+		}//Template
+		Template
+		{
+			Radiant.RectangleOpen.EndSet.Radiant
+			Cut 0 0 0.88 0 0 0 0.38 0.38 0.42
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.81 0 0 0 0.4 0.47 0.56
+		}//Template
+		Template
+		{
+			Radiant.RectangleV.Bezel.Radiant
+			Cut 0 0 0.81 0 0 0 0.35 0.35 0.34
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.76 0 0 0 0.4 0.4 0.4
+		}//Template
+		Template
+		{
+			Radiant.RectangleV.Claw.Radiant
+			Cut 0 0 0.86 0 0 0 0.38 0.38 0.36
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.79 0 0 360 0.4 0.4 0.36
+		}//Template
+		Template
+		{
+			Radiant.RectangleV.EndSet.Radiant
+			Cut 0 0 0.88 0 0 0 0.38 0.38 0.42
+			RingBand 0 0 0 0 0 0 0.8 0.8 0.8
+			Setting 0 0 0.81 0 0 0 0.4 0.47 0.56
+		}//Template
+}//RingTemplates
